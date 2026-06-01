@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <firstName>John</firstName>
+    <lastName>Doe</lastName>
+    <age>22</age>
+    <averageGrade>8.7</averageGrade>
+    <active>true</active>
+    <group>A</group>
+
+    <subjects>
+        <subject>
+            <name>Mathematics</name>
+            <credits>5</credits>
+        </subject>
+
+        <subject>
+            <name>Physics</name>
+            <credits>4</credits>
+        </subject>
+    </subjects>
+</student>
